@@ -4,3 +4,5 @@ dist/
 reports/allure-results/
 reports/allure-report/
 reports/screenshots/
+reports/cucumber-report.html
+reports/cucumber-report.json
